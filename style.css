@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Uma boa prática para controle de caixa */
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    text-align: center;
+   
+}
+div{
+    margin-bottom: 70px;
+    
+}
+    
+p{
+    margin: 10px auto;
+    width: 980px;
+    text-align: justify;
+    height: 28px;
+    font-size: 18px; 
+}
+.cabeça {
+    background-color: #afddfb;
+    
+}
+.logo{
+    width: 150px;
+}
+.paragrafo-logo{
+    margin-top: 15px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+.link1{
+    color: #1d1d1d;
+    border-bottom: 2px solid #1d1d1d;
+    text-decoration: none;
+    margin: none 10px;
+    text-align: center;
+}
+.casa{
+    margin-top: 50px;
+    padding: 0;
+
+}
+span{
+    font-weight: bold;
+    color: rgb(10, 95, 192) ;
+}
+.img-unica{
+    width: 450px;
+}
+.div3{
+    background-color: #1d80c1; 
+    color: #ffffff;
+    font-size: 22px;
+   
+}
+.branco{
+    color: #ffffff;
+    font-size: 28px;  
+}
+ul{
+    margin: 40px auto;
+    text-align: left;
+    width: fit-content;
+}
+li{
+  text-align: left;
+  font-size: 22px;
+}
+.amarelo{
+    color:yellow;
+}
+.titulo-azul{
+    color:#1d80c1;
+    margin-bottom: 10px;
+}
+h1{
+    color: #1d1d1d;
+    margin-bottom: 5px;
+}
+h2{
+    font-weight: normal;
+    color: #1c81c0;
+    margin-top: 0;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+iframe{
+    width: 900px;
+    height: 500px;
+}
